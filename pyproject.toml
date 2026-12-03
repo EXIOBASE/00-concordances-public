@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "Published concordance (correspondence) tables for EXIOBASE classifications"
 authors = [{name = "EXIOBASE Consortium"}]
 readme = "README.md"
+license = "MIT"
 requires-python = ">=3.11"
 dependencies = [
     "pandas>=2.1",

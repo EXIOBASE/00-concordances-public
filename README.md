@@ -46,3 +46,13 @@ load_wide("international", "hs1996_exiobase3p")  # wide matrix
 ```
 
 The loader needs only `pandas`.
+
+
+## Licence
+
+- **Concordance tables and documentation** (everything under
+  `concordances/`, this README and `CHANGELOG.md`) are licensed under the
+  [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+  See [LICENSE-DATA](LICENSE-DATA).
+- **Python code** (`src/`, `tests/` and `pyproject.toml`) is licensed under
+  the MIT licence. See [LICENSE](LICENSE).
